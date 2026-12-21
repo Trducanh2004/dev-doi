@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dev Đời Studio"
+  short_description: "Dựng hoạt hình dọc về nghề IT bằng Remotion"
+  default_prompt: "Dùng $dev-doi để dựng một tập hoạt hình 2D về Minh, giữ nhất quán nhân vật và xuất MP4."

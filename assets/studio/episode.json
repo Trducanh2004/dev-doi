@@ -1,0 +1,8 @@
+{
+ "voice":null, "music":"theme.wav",
+ "scenes":[
+ {"id":"wait","seconds":3,"label":"CÀ PHÊ  /  17:42","title":"Phỏng vấn lần 10","text":"Minh chờ email suốt cả chiều.","mood":"hope","action":"type","zoom":1.07,"sfx":"keys.wav"},
+ {"id":"mail","seconds":2.6,"label":"HỘP THƯ  /  01","title":"Bạn đã được chọn!","text":"Cuối cùng, cậu cũng được chọn…","mood":"joy","action":"wave","zoom":1.19,"sfx":"ping.wav"},
+ {"id":"reveal","seconds":3.4,"label":"TIN KHUYẾN MÃI","title":"Giảm 5% trà đào","text":"…để nhận mã giảm giá trà đào.","mood":"shock","action":"freeze","zoom":1.32,"sfx":"drop.wav"}
+ ]
+}

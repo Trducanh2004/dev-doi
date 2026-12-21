@@ -1,0 +1,1 @@
+{"name":"dev-doi-studio","private":true,"scripts":{"preview":"remotion studio src/index.jsx","render":"remotion render src/index.jsx Episode out/episode.mp4","check":"node check.mjs"},"dependencies":{"@remotion/cli":"4.0.551","remotion":"4.0.551","react":"19.2.4","react-dom":"19.2.4"}}
